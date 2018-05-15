@@ -11,5 +11,5 @@ The method provides data confidentiality, secure key distribution and signature 
 ## Contents
  - Configuration files to set up the ad hoc network.
  - Cryptography.
-               - Symmetric key algorithm: Blowfish cipher.
-               - Asymmetric key algorithm: RSA.
+              * Symmetric key algorithm: Blowfish cipher.
+              * Asymmetric key algorithm: RSA.
